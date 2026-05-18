@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|e:\\tiosam\\listadetarefascompleto-main\\listadetarefascompleto-main\\backendlistadetarefas\\listadetarefas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|solutionrelative:listadetarefas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|e:\\tiosam\\listadetarefascompleto-main\\listadetarefascompleto-main\\backendlistadetarefas\\listadetarefas\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|solutionrelative:listadetarefas\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|e:\\tiosam\\listadetarefascompleto-main\\listadetarefascompleto-main\\backendlistadetarefas\\listadetarefas\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|solutionrelative:listadetarefas\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|e:\\tiosam\\listadetarefascompleto-main\\listadetarefascompleto-main\\backendlistadetarefas\\listadetarefas\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|solutionrelative:listadetarefas\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|e:\\tiosam\\listadetarefascompleto-main\\listadetarefascompleto-main\\backendlistadetarefas\\listadetarefas\\controllers\\tarefascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|solutionrelative:listadetarefas\\controllers\\tarefascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|e:\\tiosam\\listadetarefascompleto-main\\listadetarefascompleto-main\\backendlistadetarefas\\listadetarefas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|solutionrelative:listadetarefas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|e:\\tiosam\\listadetarefascompleto-main\\listadetarefascompleto-main\\backendlistadetarefas\\listadetarefas\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|solutionrelative:listadetarefas\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|e:\\tiosam\\listadetarefascompleto-main\\listadetarefascompleto-main\\backendlistadetarefas\\listadetarefas\\models\\tarefa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA05253A-8A6D-456F-8A39-F1542A3888D8}|ListaDeTarefas\\ListaDeTarefas.csproj|solutionrelative:listadetarefas\\models\\tarefa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Program.cs",
+              "RelativeDocumentMoniker": "ListaDeTarefas\\Program.cs",
+              "ToolTip": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Program.cs",
+              "RelativeToolTip": "ListaDeTarefas\\Program.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAADcAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:11:49.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ListaDeTarefas\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ListaDeTarefas\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwBoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:08:21.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\appsettings.json",
+              "RelativeDocumentMoniker": "ListaDeTarefas\\appsettings.json",
+              "ToolTip": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\appsettings.json",
+              "RelativeToolTip": "ListaDeTarefas\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T19:15:29.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TarefasController.cs",
+              "DocumentMoniker": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Controllers\\TarefasController.cs",
+              "RelativeDocumentMoniker": "ListaDeTarefas\\Controllers\\TarefasController.cs",
+              "ToolTip": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Controllers\\TarefasController.cs",
+              "RelativeToolTip": "ListaDeTarefas\\Controllers\\TarefasController.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAcwGwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:08:32.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ListaDeTarefas\\Models\\User.cs",
+              "ToolTip": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Models\\User.cs",
+              "RelativeToolTip": "ListaDeTarefas\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:06:02.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ListaDeTarefas\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ListaDeTarefas\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:07:54.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ListaDeTarefas\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ListaDeTarefas\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:08:09.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Tarefa.cs",
+              "DocumentMoniker": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Models\\Tarefa.cs",
+              "RelativeDocumentMoniker": "ListaDeTarefas\\Models\\Tarefa.cs",
+              "ToolTip": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\Models\\Tarefa.cs",
+              "RelativeToolTip": "ListaDeTarefas\\Models\\Tarefa.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T19:07:33.278Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

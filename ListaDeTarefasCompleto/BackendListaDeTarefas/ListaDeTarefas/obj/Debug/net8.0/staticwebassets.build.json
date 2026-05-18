@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "Jq1YYKTIMaSyuh84lfBcO70DUsspsmb2Ep7hjj885ko=",
+  "Source": "ListaDeTarefas",
+  "BasePath": "_content/ListaDeTarefas",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ListaDeTarefas\\wwwroot",
+      "Source": "ListaDeTarefas",
+      "ContentRoot": "E:\\TioSam\\ListaDeTarefasCompleto-main\\ListaDeTarefasCompleto-main\\BackendListaDeTarefas\\ListaDeTarefas\\wwwroot\\",
+      "BasePath": "_content/ListaDeTarefas",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}
